@@ -1,0 +1,393 @@
+{
+  "users": [
+    {
+      "id": "admin_1",
+      "name": "Rithika (Admin)",
+      "email": "rithika94881@gmail.com",
+      "role": "Admin",
+      "phone": "9488149176",
+      "address": "36/F, Thilagar 2nd Street, SN Palayam, Coimbatore - 641007, Tamil Nadu, India",
+      "createdAt": "2026-05-01T00:00:00.000Z",
+      "passwordHash": "admin123"
+    },
+    {
+      "id": "staff_1",
+      "name": "Priya Sharma (Staff)",
+      "email": "staff@eleganza.com",
+      "role": "Staff",
+      "phone": "9876543210",
+      "address": "Avinashi Road, Coimbatore - 641004, Tamil Nadu, India",
+      "createdAt": "2026-05-15T00:00:00.000Z",
+      "passwordHash": "staff123"
+    },
+    {
+      "id": "cust_1",
+      "name": "Anjali Nair",
+      "email": "customer@eleganza.com",
+      "role": "Customer",
+      "phone": "9444123456",
+      "address": "102, Lakshmi Apartments, Race Course, Coimbatore - 641018, Tamil Nadu, India",
+      "createdAt": "2026-06-01T00:00:00.000Z",
+      "passwordHash": "customer123"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "name": "Shahi Guldasta Kanchipuram Saree",
+      "description": "Exquisite hand-woven pure Kanchipuram silk saree featuring heavy gold zari borders and an elaborate maroon pallu depicting royal floral bouquets. Highly curated for the elite Indian bride. Set includes unstitched premium blouse fabric with matching hand-embroidered sleeve motifs.",
+      "price": 48000,
+      "discount": 10,
+      "rating": 4.9,
+      "reviewsCount": 3,
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Royal Maroon & Gold",
+        "Crimson Red",
+        "Antique Crimson"
+      ],
+      "images": [
+        "/src/assets/images/eleganza_bridal_saree_showcase_1783065904243.jpg",
+        "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Bridal Sarees",
+      "stock": 5,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "isTrending": true,
+      "reviews": [
+        {
+          "id": "rev_1",
+          "userId": "cust_2",
+          "userName": "Aarti Krishnan",
+          "rating": 5,
+          "comment": "Absolutely stunning! The gold embroidery and silk texture are of incredibly high quality. Worth every rupee.",
+          "createdAt": "2026-06-15T10:30:00Z"
+        },
+        {
+          "id": "rev_2",
+          "userId": "cust_3",
+          "userName": "Meera Iyer",
+          "rating": 5,
+          "comment": "Draped this for my engagement, got endless compliments. Eleganza is indeed premium.",
+          "createdAt": "2026-06-20T14:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod_2",
+      "name": "Mayur Pallav Pure Banarasi Saree",
+      "description": "Luxurious pure Banarasi georgette silk saree in deep wine red, featuring authentic antique gold zari jaal work showcasing hand-woven peacock (Mayur) motifs across the fabric. A timeless masterpiece that blends heritage with modern luxury.",
+      "price": 29500,
+      "discount": 15,
+      "rating": 4.8,
+      "reviewsCount": 1,
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Wine Red",
+        "Emerald Green",
+        "Royal Blue"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Silk Sarees",
+      "stock": 8,
+      "isBestSeller": true,
+      "reviews": [
+        {
+          "id": "rev_3",
+          "userId": "cust_4",
+          "userName": "Divya Nair",
+          "rating": 4,
+          "comment": "Beautiful heavy saree. Perfect for close family weddings.",
+          "createdAt": "2026-06-10T09:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod_3",
+      "name": "Gulab Bari Royal Maroon Lehenga",
+      "description": "Breathtaking bridal lehenga in rich velvet and heavy raw silk. Handcrafted with gold dabka and zardozi embroidery forming beautiful floral fields (Gulab Bari). Designed with comfortable soft satin lining, double sheer organza dupattas, and detailed hand-sewn tassels.",
+      "price": 89000,
+      "discount": 12,
+      "rating": 5,
+      "reviewsCount": 2,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Royal Maroon",
+        "Deep Crimson"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Lehengas",
+      "stock": 3,
+      "isTrending": true,
+      "reviews": [
+        {
+          "id": "rev_4",
+          "userId": "cust_5",
+          "userName": "Ritu Sen",
+          "rating": 5,
+          "comment": "The craftsmanship on this lehenga is otherworldly. Extremely heavy and royal looking.",
+          "createdAt": "2026-06-25T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "prod_4",
+      "name": "Devsena Temple Border Silk Saree",
+      "description": "Drape yourself in south Indian royalty. Made from pure Kanchipuram mulberry silk, this beautiful magenta saree features thick antique gold tissue temple borders, dynamic check motifs, and a gorgeous geometric zari pallu.",
+      "price": 19800,
+      "discount": 5,
+      "rating": 4.7,
+      "reviewsCount": 1,
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Magenta & Gold",
+        "Teal & Gold"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Silk Sarees",
+      "stock": 12,
+      "isNewArrival": true,
+      "reviews": []
+    },
+    {
+      "id": "prod_5",
+      "name": "Noor Jahan Ivory Lehenga Set",
+      "description": "Exquisite ivory georgette bridal lehenga embellished with premium gold mirror-work borders, micro-pearl hand embroidery, and floral resham work. Styled with a sweetheart-neck blouse and gold-fringe net dupatta.",
+      "price": 36500,
+      "discount": 10,
+      "rating": 4.8,
+      "reviewsCount": 2,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Ivory Gold",
+        "Soft Champagne"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Bridal Wear",
+      "stock": 4,
+      "isTrending": true,
+      "reviews": []
+    },
+    {
+      "id": "prod_6",
+      "name": "Rajkumari Zari Velvet Anarkali",
+      "description": "Designed for luxury evening party wear, this heavy premium velvet floor-length Anarkali suit features rich gold thread-work on the neckline and hem. It comes with high-quality silk pants and an authentic woven organza dupatta.",
+      "price": 15400,
+      "discount": 15,
+      "rating": 4.6,
+      "reviewsCount": 4,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Deep Burgundy",
+        "Emerald Green",
+        "Royal Navy"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Party Wear",
+      "stock": 15,
+      "isBestSeller": true,
+      "reviews": []
+    },
+    {
+      "id": "prod_7",
+      "name": "Sabyasachi Inspired Floral Lehenga",
+      "description": "An outstanding boutique lehenga crafted from pure handprinted organza silk, with delicate floral patterns and micro-sequined borders. Perfectly lightweight yet highly elegant for bridesmaids and summer wedding festivals.",
+      "price": 32000,
+      "discount": 8,
+      "rating": 4.9,
+      "reviewsCount": 1,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Blush Pink",
+        "Mint Green",
+        "Ivory Cream"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Lehengas",
+      "stock": 6,
+      "isNewArrival": true,
+      "reviews": []
+    },
+    {
+      "id": "prod_8",
+      "name": "Chanderi Gold Thread Designer Saree",
+      "description": "Crafted by master weavers in Chanderi, this translucent cotton-silk saree features delicate gold buttis and a beautiful metallic borders. Suitable for formal events, daytime festivals, and classic elegance.",
+      "price": 11200,
+      "discount": 10,
+      "rating": 4.5,
+      "reviewsCount": 3,
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Off-White Gold",
+        "Mustard Gold",
+        "Peach Gold"
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=800"
+      ],
+      "category": "Designer Sarees",
+      "stock": 18,
+      "reviews": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_1001",
+      "userId": "cust_1",
+      "customerName": "Anjali Nair",
+      "customerEmail": "customer@eleganza.com",
+      "customerPhone": "9444123456",
+      "shippingAddress": "102, Lakshmi Apartments, Race Course, Coimbatore - 641018, Tamil Nadu, India",
+      "items": [
+        {
+          "productId": "prod_2",
+          "name": "Mayur Pallav Pure Banarasi Saree",
+          "price": 25075,
+          "quantity": 1,
+          "size": "Free Size",
+          "color": "Wine Red",
+          "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=800"
+        }
+      ],
+      "subtotal": 25075,
+      "discountAmount": 2507.5,
+      "shippingFee": 150,
+      "total": 22717.5,
+      "paymentMethod": "Online",
+      "paymentStatus": "Paid",
+      "status": "Delivered",
+      "couponCode": "ROYAL10",
+      "trackingNumber": "ELG-TRK-7849102",
+      "createdAt": "2026-06-15T12:00:00.000Z",
+      "updatedAt": "2026-06-18T16:45:00.000Z"
+    },
+    {
+      "id": "ord_1002",
+      "userId": "cust_1",
+      "customerName": "Anjali Nair",
+      "customerEmail": "customer@eleganza.com",
+      "customerPhone": "9444123456",
+      "shippingAddress": "102, Lakshmi Apartments, Race Course, Coimbatore - 641018, Tamil Nadu, India",
+      "items": [
+        {
+          "productId": "prod_6",
+          "name": "Rajkumari Zari Velvet Anarkali",
+          "price": 13090,
+          "quantity": 1,
+          "size": "M",
+          "color": "Deep Burgundy",
+          "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&q=80&w=800"
+        }
+      ],
+      "subtotal": 13090,
+      "discountAmount": 0,
+      "shippingFee": 150,
+      "total": 13240,
+      "paymentMethod": "COD",
+      "paymentStatus": "Pending",
+      "status": "Processing",
+      "trackingNumber": "ELG-TRK-9051833",
+      "createdAt": "2026-07-01T09:30:00.000Z",
+      "updatedAt": "2026-07-01T14:20:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "ROYAL10",
+      "discountType": "percentage",
+      "value": 10,
+      "minOrderValue": 5000,
+      "isActive": true
+    },
+    {
+      "code": "GOLD20",
+      "discountType": "percentage",
+      "value": 20,
+      "minOrderValue": 15000,
+      "isActive": true
+    },
+    {
+      "code": "ELEGANZA5000",
+      "discountType": "fixed",
+      "value": 5000,
+      "minOrderValue": 30000,
+      "isActive": true
+    },
+    {
+      "code": "FESTIVE15",
+      "discountType": "percentage",
+      "value": 15,
+      "minOrderValue": 10000,
+      "isActive": true
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq_1",
+      "name": "Sarah Joseph",
+      "email": "sarah.j@example.com",
+      "phone": "9845123984",
+      "subject": "Custom Saree Customization Inquiry",
+      "message": "Hello, do you offer customized embroidery for Kanchipuram sarees? I want a specific floral design on the sleeve for a bridal order.",
+      "status": "Open",
+      "createdAt": "2026-06-28T08:15:00.000Z"
+    }
+  ],
+  "carts": {
+    "cust_1": [
+      {
+        "productId": "prod_4",
+        "quantity": 1,
+        "selectedSize": "Free Size",
+        "selectedColor": "Magenta & Gold"
+      }
+    ]
+  },
+  "wishlists": {
+    "cust_1": [
+      "prod_1",
+      "prod_3"
+    ]
+  }
+}

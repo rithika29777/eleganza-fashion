@@ -1,0 +1,8 @@
+{
+  "name": "Eleganza Fashion",
+  "description": "Premium Full-Stack Luxury Boutique Experience featuring elegant Indian ethnic wear, designer sarees, bridal lehengas, interactive AI styling recommendations, and an integrated admin and staff dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
